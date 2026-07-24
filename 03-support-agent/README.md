@@ -141,7 +141,7 @@ expected outcome.
 | Malformed LLM output | Treated as a decline → escalate (fail toward humans, never toward guessing) |
 | Unknown login email vs wrong password | Identical 401 — no account enumeration |
 
-## Interview talking points
+## Design
 
 - **“Why a deterministic gate instead of asking the LLM if it's confident?”**
   LLM self-reported confidence is poorly calibrated and unauditable. Similarity
